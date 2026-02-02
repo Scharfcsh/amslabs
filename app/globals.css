@@ -2,6 +2,7 @@
 @import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
+/* #9fe971 */
 
 :root {
   /* updated tokens to match  color palette: vibrant green, navy blue, and clean whites */

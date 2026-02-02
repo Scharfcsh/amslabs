@@ -14,9 +14,10 @@ export const jomhuria = Jomhuria({
   variable: "--font-jomhuria",
 });
 export const metadata: Metadata = {
-  title: "Personal Portfolio | Product & Code",
-  description: "A readable, Wise-inspired portfolio showcasing modern web development and design.",
+  title: "AMS Labs | Software Development & Products",
+  description: "AMS Labs is a software development company that builds products and delivers custom solutions. Home of Nexus HRCMS - the modern HR platform for organizations.",
   generator: "v0.app",
+  keywords: ["software development", "web development", "SaaS", "HRCMS", "Nexus", "AMS Labs", "custom software"],
   icons: {
     icon: "/Logo_short.svg"
   }
